@@ -1,1 +1,1 @@
-[[exlimation_mark.png|Test]] 
+[[zendesk/exlimation_mark.png|Test]] 
