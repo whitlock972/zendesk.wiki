@@ -1,3 +1,3 @@
 
 
-[[exlimation_mark.png|ALT TEXT]] 
+[[zendesk/exlimation_mark.png|ALT TEXT]] 
