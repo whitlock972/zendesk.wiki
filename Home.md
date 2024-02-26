@@ -1,1 +1,1 @@
-[[/images/path/to/image.ext|ALT TEXT]] 
+[[exlimation_mark.png|Test]] 
